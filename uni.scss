@@ -1,0 +1,50 @@
+/* 全局 SCSS 变量 - 独处自愈馆设计系统 */
+
+/* 背景色 */
+$bg-page: #F1EFE8;        /* 页面背景 - 暖白 */
+$bg-card: #FFFFFF;         /* 卡片背景 */
+$bg-subtle: #F7F5F0;       /* 次级背景 */
+
+/* 文字色 */
+$text-primary: #2C2C2A;    /* 主文字 */
+$text-secondary: #5F5E5A;   /* 次文字 */
+$text-tertiary: #888780;    /* 辅助文字 */
+
+/* 边框色 */
+$border-light: #D3D1C7;     /* 默认边框 */
+$border-lighter: #E8E6DF;   /* 更淡边框 */
+
+/* 模块色系 - 背景前景配对 */
+$teal-bg: #E1F5EE;
+$teal-fg: #1D9E75;
+
+$coral-bg: #FAECE7;
+$coral-fg: #D85A30;
+
+$green-bg: #EAF3DE;
+$green-fg: #639922;
+
+$blue-bg: #E6F1FB;
+$blue-fg: #378ADD;
+
+$red-bg: #FCEBEB;
+$red-fg: #E24B4A;
+
+$amber-bg: #FAEEDA;
+$amber-fg: #BA7517;
+
+$pink-bg: #FBEAF0;
+$pink-fg: #D4537E;
+
+/* 圆角 */
+$radius-sm: 8rpx;
+$radius-md: 20rpx;
+$radius-lg: 28rpx;
+$radius-xl: 40rpx;
+
+/* 间距 */
+$space-xs: 12rpx;
+$space-sm: 20rpx;
+$space-md: 32rpx;
+$space-lg: 48rpx;
+$space-xl: 64rpx;

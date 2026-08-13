@@ -1,0 +1,55 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationStyle": "custom",
+        "backgroundColor": "#F1EFE8",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/healing/index",
+      "style": {
+        "navigationBarTitleText": "情绪自愈急救箱",
+        "navigationBarBackgroundColor": "#F1EFE8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F1EFE8"
+      }
+    },
+    {
+      "path": "pages/safety/index",
+      "style": {
+        "navigationBarTitleText": "独居安全守护",
+        "navigationBarBackgroundColor": "#F1EFE8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F1EFE8"
+      }
+    },
+    {
+      "path": "pages/discipline/index",
+      "style": {
+        "navigationBarTitleText": "反内卷轻自律",
+        "navigationBarBackgroundColor": "#F1EFE8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F1EFE8"
+      }
+    },
+    {
+      "path": "pages/organize/index",
+      "style": {
+        "navigationBarTitleText": "独居生活轻整理",
+        "navigationBarBackgroundColor": "#F1EFE8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F1EFE8"
+      }
+    }
+  ],
+  "globalStyle": {
+    "backgroundColor": "#F1EFE8",
+    "backgroundColorTop": "#F1EFE8",
+    "backgroundColorBottom": "#F1EFE8",
+    "navigationBarBackgroundColor": "#F1EFE8",
+    "navigationBarTextStyle": "black"
+  }
+}

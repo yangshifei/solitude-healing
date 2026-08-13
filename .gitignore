@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# uni-app 构建产物
+unpackage/
+
+# HBuilderX
+.hbuilderx/
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+*.local
+
+# 日志
+*.log
+npm-debug.log*
